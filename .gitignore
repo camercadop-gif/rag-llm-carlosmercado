@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environments
+.env
+.venv/
+venv/
+
+# Data
+data/
+*.csv
+*.pdf
+*.txt
+
+# Modelos
+*.bin
+*.pt
+
+# Notebooks
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+.DS_Store
